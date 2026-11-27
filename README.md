@@ -1,3 +1,7 @@
+> **CouchNight AetherEngine** — a fork of AetherEngine as used by Silo ([Silo-Server/AetherEngine](https://github.com/Silo-Server/AetherEngine)),
+> consumed by the CouchNight Apple apps. CouchNight is not affiliated with or endorsed by Silo Media L.L.C.
+> AetherEngine's licence is unchanged; see [LICENSE](LICENSE).
+
 <p align="center">
   <img src=".github/aetherengine-logo.png" alt="AetherEngine" width="180">
 </p>
